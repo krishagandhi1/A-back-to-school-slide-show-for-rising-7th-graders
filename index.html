@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<template id="__bundler_thumbnail" data-bg-color="#FFFBF0">
+  <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+    <rect width="200" height="120" fill="#FFFBF0"/>
+    <circle cx="30" cy="20" r="26" fill="#FFD166"/>
+    <circle cx="180" cy="100" r="20" fill="#7C5CFC"/>
+    <text x="100" y="65" font-family="sans-serif" font-weight="900" font-size="20" fill="#2B2B3A" text-anchor="middle">7th Grade</text>
+  </svg>
+</template>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #2b2b3a; }
+  .blob { border-radius: 50%; }
+</style>
+</helmet>
+
+<x-import component-from-global-scope="deck-stage" from="./deck-stage.js" width="1920" height="1080" hint-size="100%,100%">
+
+<section data-label="Title" data-speaker-notes="Welcome everyone, high energy opener." style="width:1920px;height:1080px;background:#FFFBF0;font-family:'Nunito',sans-serif;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;">
+  <div class="blob" style="position:absolute;width:420px;height:420px;background:#FFD166;top:-140px;left:-120px;"></div>
+  <div class="blob" style="position:absolute;width:300px;height:300px;background:#7C5CFC;bottom:-100px;right:-60px;"></div>
+  <div class="blob" style="position:absolute;width:180px;height:180px;background:#FF6B57;bottom:80px;left:120px;"></div>
+  <div class="blob" style="position:absolute;width:140px;height:140px;background:#14B8A6;top:110px;right:180px;"></div>
+  <div style="position:relative;z-index:2;width:190px;height:190px;margin-bottom:20px;">
+    <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="mascot-title" shape="circle" placeholder="RCMS panther mascot" hint-size="190px,190px"></x-import>
+  </div>
+  <div style="position:relative;z-index:2;background:#7C5CFC;color:#FFFBF0;font-family:'Poppins',sans-serif;font-weight:800;font-size:28px;letter-spacing:3px;padding:14px 36px;border-radius:100px;margin-bottom:36px;">RACHEL CARSON MIDDLE SCHOOL</div>
+  <h1 style="position:relative;z-index:2;font-family:'Poppins',sans-serif;font-weight:900;font-size:150px;line-height:1;color:#2B2B3A;margin:0;">Welcome to<br>7th Grade!</h1>
+  <p style="position:relative;z-index:2;font-size:38px;color:#5B5470;font-weight:700;margin-top:36px;max-width:900px;">You made it. New year, new you — let's get you ready.</p>
+</section>
+
+<section data-label="You've Got This" data-speaker-notes="Reassure students, normalize nerves and excitement." style="width:1920px;height:1080px;background:#F1EAFB;font-family:'Nunito',sans-serif;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:0 160px;box-sizing:border-box;">
+  <div class="blob" style="position:absolute;width:260px;height:260px;background:#FFD166;top:-80px;right:120px;"></div>
+  <div class="blob" style="position:absolute;width:200px;height:200px;background:#FF6B57;bottom:-60px;left:200px;"></div>
+  <div style="position:relative;z-index:2;max-width:1300px;text-align:center;">
+    <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:26px;letter-spacing:2px;color:#7C5CFC;margin-bottom:24px;">A LITTLE PEP TALK</div>
+    <h2 style="font-family:'Poppins',sans-serif;font-weight:900;font-size:96px;color:#2B2B3A;margin:0 0 40px;line-height:1.25;">Nervous <span style="color:#FF6B57;">and</span> excited?<br>That's normal — <span style="color:#14B8A6;">and good.</span></h2>
+    <p style="font-size:36px;color:#5B5470;font-weight:700;max-width:1000px;margin:0 auto;">Every single 7th grader felt exactly like you do right now. You'll figure out your locker, your schedule, and your people faster than you think.</p>
+  </div>
+</section>
+
+<section data-label="What's Different" data-speaker-notes="Explain the big shifts from 6th to 7th grade." style="width:1920px;height:1080px;background:#FFFBF0;font-family:'Nunito',sans-serif;position:relative;overflow:hidden;padding:100px 140px;box-sizing:border-box;">
+  <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:26px;letter-spacing:2px;color:#14B8A6;margin-bottom:20px;">HOW THIS YEAR IS DIFFERENT</div>
+  <h2 style="font-family:'Poppins',sans-serif;font-weight:900;font-size:76px;color:#2B2B3A;margin:0 0 60px;">What's new in 7th grade</h2>
+  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:36px;">
+    <div style="background:#FFF;border-radius:28px;padding:40px;display:flex;gap:26px;align-items:flex-start;">
+      <div style="width:64px;height:64px;border-radius:50%;background:#FFD166;flex:none;"></div>
+      <div><div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:32px;color:#2B2B3A;margin-bottom:10px;">More independence</div><div style="font-size:26px;color:#5B5470;font-weight:600;">You'll manage more on your own — teachers expect you to track your own work.</div></div>
+    </div>
+    <div style="background:#FFF;border-radius:28px;padding:40px;display:flex;gap:26px;align-items:flex-start;">
+      <div style="width:64px;height:64px;border-radius:50%;background:#FF6B57;flex:none;"></div>
+      <div><div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:32px;color:#2B2B3A;margin-bottom:10px;">Harder classes</div><div style="font-size:26px;color:#5B5470;font-weight:600;">Bigger projects, more homework — and more time to plan for it.</div></div>
+    </div>
+    <div style="background:#FFF;border-radius:28px;padding:40px;display:flex;gap:26px;align-items:flex-start;">
+      <div style="width:64px;height:64px;border-radius:50%;background:#7C5CFC;flex:none;"></div>
+      <div><div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:32px;color:#2B2B3A;margin-bottom:10px;">Same building, new rhythm</div><div style="font-size:26px;color:#5B5470;font-weight:600;">You know RCMS already — this year just moves a little faster.</div></div>
+    </div>
+    <div style="background:#FFF;border-radius:28px;padding:40px;display:flex;gap:26px;align-items:flex-start;">
+      <div style="width:64px;height:64px;border-radius:50%;background:#14B8A6;flex:none;"></div>
+      <div><div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:32px;color:#2B2B3A;margin-bottom:10px;">You're a leader now</div><div style="font-size:26px;color:#5B5470;font-weight:600;">6th graders are watching how 7th graders act. Set the tone.</div></div>
+    </div>
+  </div>
+</section>
+
+<section data-label="Schedule &amp; Locker" data-speaker-notes="Cover locker combo practice and reading the schedule." style="width:1920px;height:1080px;background:#EAF7F5;font-family:'Nunito',sans-serif;position:relative;overflow:hidden;padding:100px 140px;box-sizing:border-box;">
+  <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:26px;letter-spacing:2px;color:#0E9488;margin-bottom:20px;">LOGISTICS 101</div>
+  <h2 style="font-family:'Poppins',sans-serif;font-weight:900;font-size:76px;color:#2B2B3A;margin:0 0 60px;">Your schedule &amp; locker</h2>
+  <div style="display:grid;grid-template-columns:1.1fr 1fr;gap:60px;">
+    <div style="background:#FFF;border-radius:28px;padding:48px;">
+      <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:34px;color:#2B2B3A;margin-bottom:24px;">Reading your schedule</div>
+      <div style="font-size:26px;color:#5B5470;font-weight:600;line-height:1.7;">
+        Look for room numbers, not just teacher names. Walk your route once before day one if you can — knowing where you're going kills the panic.
+      </div>
+    </div>
+    <div style="background:#7C5CFC;border-radius:28px;padding:48px;color:#FFFBF0;">
+      <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:34px;margin-bottom:24px;">Locker tip</div>
+      <div style="font-size:26px;font-weight:600;line-height:1.7;">
+        Practice your combo 5 times before the first bell. Keep a spare copy of it somewhere only you'd think to look.
+      </div>
+    </div>
+  </div>
+  <div style="margin-top:36px;background:#FFD166;border-radius:28px;padding:36px 48px;font-family:'Poppins',sans-serif;font-weight:800;font-size:30px;color:#2B2B3A;">Between classes, you get about 5 minutes — that's enough for locker + bathroom, not a full hangout.</div>
+</section>
+
+<section data-label="Supplies Checklist" data-speaker-notes="Go through the generic supply list." style="width:1920px;height:1080px;background:#FFFBF0;font-family:'Nunito',sans-serif;position:relative;overflow:hidden;padding:100px 140px;box-sizing:border-box;">
+  <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:26px;letter-spacing:2px;color:#FF6B57;margin-bottom:20px;">GET STOCKED UP</div>
+  <h2 style="font-family:'Poppins',sans-serif;font-weight:900;font-size:76px;color:#2B2B3A;margin:0 0 56px;">Supplies checklist</h2>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:28px;">
+    <div style="background:#FFE1DC;border-radius:24px;padding:32px;font-family:'Poppins',sans-serif;font-weight:700;font-size:28px;color:#2B2B3A;">Binder + dividers</div>
+    <div style="background:#FFF3D2;border-radius:24px;padding:32px;font-family:'Poppins',sans-serif;font-weight:700;font-size:28px;color:#2B2B3A;">Pencils &amp; pens</div>
+    <div style="background:#DDF3EF;border-radius:24px;padding:32px;font-family:'Poppins',sans-serif;font-weight:700;font-size:28px;color:#2B2B3A;">Folders (1 per class)</div>
+    <div style="background:#E7E1FB;border-radius:24px;padding:32px;font-family:'Poppins',sans-serif;font-weight:700;font-size:28px;color:#2B2B3A;">Notebook paper</div>
+    <div style="background:#E7E1FB;border-radius:24px;padding:32px;font-family:'Poppins',sans-serif;font-weight:700;font-size:28px;color:#2B2B3A;">Highlighters</div>
+    <div style="background:#DDF3EF;border-radius:24px;padding:32px;font-family:'Poppins',sans-serif;font-weight:700;font-size:28px;color:#2B2B3A;">Planner or agenda</div>
+    <div style="background:#FFF3D2;border-radius:24px;padding:32px;font-family:'Poppins',sans-serif;font-weight:700;font-size:28px;color:#2B2B3A;">Scissors &amp; glue stick</div>
+    <div style="background:#FFE1DC;border-radius:24px;padding:32px;font-family:'Poppins',sans-serif;font-weight:700;font-size:28px;color:#2B2B3A;">Backpack that fits it all</div>
+  </div>
+  <div style="margin-top:40px;font-size:26px;color:#5B5470;font-weight:700;">Tip: label everything with your name — stuff grows legs in middle school.</div>
+</section>
+
+<section data-label="Tips: Time Management" data-speaker-notes="Time management strategies." style="width:1920px;height:1080px;background:#F1EAFB;font-family:'Nunito',sans-serif;position:relative;overflow:hidden;padding:100px 140px;box-sizing:border-box;display:flex;flex-direction:column;">
+  <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:26px;letter-spacing:2px;color:#7C5CFC;margin-bottom:20px;">TIPS &amp; TRICKS · TIME</div>
+  <h2 style="font-family:'Poppins',sans-serif;font-weight:900;font-size:76px;color:#2B2B3A;margin:0 0 56px;">Managing your time</h2>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px;flex:1;">
+    <div style="background:#FFF;border-radius:28px;padding:40px;display:flex;flex-direction:column;">
+      <div style="font-family:'Poppins',sans-serif;font-weight:900;font-size:56px;color:#7C5CFC;margin-bottom:16px;">1</div>
+      <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:30px;color:#2B2B3A;margin-bottom:12px;">Use a planner</div>
+      <div style="font-size:24px;color:#5B5470;font-weight:600;">Write down every assignment the second it's given, not later.</div>
+    </div>
+    <div style="background:#FFF;border-radius:28px;padding:40px;display:flex;flex-direction:column;">
+      <div style="font-family:'Poppins',sans-serif;font-weight:900;font-size:56px;color:#FF6B57;margin-bottom:16px;">2</div>
+      <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:30px;color:#2B2B3A;margin-bottom:12px;">Break it into chunks</div>
+      <div style="font-size:24px;color:#5B5470;font-weight:600;">Big projects feel small once you split them into 20-minute pieces.</div>
+    </div>
+    <div style="background:#FFF;border-radius:28px;padding:40px;display:flex;flex-direction:column;">
+      <div style="font-family:'Poppins',sans-serif;font-weight:900;font-size:56px;color:#14B8A6;margin-bottom:16px;">3</div>
+      <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:30px;color:#2B2B3A;margin-bottom:12px;">Do homework first</div>
+      <div style="font-size:24px;color:#5B5470;font-weight:600;">Get it done before screens turn on — future you will thank you.</div>
+    </div>
+  </div>
+</section>
+
+<section data-label="Tips: Study Habits" data-speaker-notes="Study habits guidance." style="width:1920px;height:1080px;background:#EAF7F5;font-family:'Nunito',sans-serif;position:relative;overflow:hidden;padding:100px 140px;box-sizing:border-box;display:flex;flex-direction:column;">
+  <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:26px;letter-spacing:2px;color:#0E9488;margin-bottom:20px;">TIPS &amp; TRICKS · STUDYING</div>
+  <h2 style="font-family:'Poppins',sans-serif;font-weight:900;font-size:76px;color:#2B2B3A;margin:0 0 56px;">Study habits that work</h2>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px;flex:1;">
+    <div style="background:#FFF;border-radius:28px;padding:40px;display:flex;flex-direction:column;">
+      <div style="font-family:'Poppins',sans-serif;font-weight:900;font-size:56px;color:#0E9488;margin-bottom:16px;">1</div>
+      <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:30px;color:#2B2B3A;margin-bottom:12px;">Find your quiet spot</div>
+      <div style="font-size:24px;color:#5B5470;font-weight:600;">Same spot, same time — your brain learns to focus faster there.</div>
+    </div>
+    <div style="background:#FFF;border-radius:28px;padding:40px;display:flex;flex-direction:column;">
+      <div style="font-family:'Poppins',sans-serif;font-weight:900;font-size:56px;color:#FFD166;margin-bottom:16px;">2</div>
+      <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:30px;color:#2B2B3A;margin-bottom:12px;">Study a little, often</div>
+      <div style="font-size:24px;color:#5B5470;font-weight:600;">20 minutes a night beats a 3-hour cram before the test.</div>
+    </div>
+    <div style="background:#FFF;border-radius:28px;padding:40px;display:flex;flex-direction:column;">
+      <div style="font-family:'Poppins',sans-serif;font-weight:900;font-size:56px;color:#FF6B57;margin-bottom:16px;">3</div>
+      <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:30px;color:#2B2B3A;margin-bottom:12px;">Ask when you're stuck</div>
+      <div style="font-size:24px;color:#5B5470;font-weight:600;">Teachers would rather answer one question now than a confused test later.</div>
+    </div>
+  </div>
+</section>
+
+<section data-label="Tips: Staying Organized" data-speaker-notes="Organization tips." style="width:1920px;height:1080px;background:#FFFBF0;font-family:'Nunito',sans-serif;position:relative;overflow:hidden;padding:100px 140px;box-sizing:border-box;display:flex;flex-direction:column;">
+  <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:26px;letter-spacing:2px;color:#FF6B57;margin-bottom:20px;">TIPS &amp; TRICKS · STAYING ORGANIZED</div>
+  <h2 style="font-family:'Poppins',sans-serif;font-weight:900;font-size:76px;color:#2B2B3A;margin:0 0 56px;">Keep it all together</h2>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px;flex:1;">
+    <div style="background:#FFE1DC;border-radius:28px;padding:40px;display:flex;flex-direction:column;">
+      <div style="font-family:'Poppins',sans-serif;font-weight:900;font-size:56px;color:#FF6B57;margin-bottom:16px;">1</div>
+      <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:30px;color:#2B2B3A;margin-bottom:12px;">A section per class</div>
+      <div style="font-size:24px;color:#5B5470;font-weight:600;">One folder or divider per subject so nothing gets lost between binders.</div>
+    </div>
+    <div style="background:#E7E1FB;border-radius:28px;padding:40px;display:flex;flex-direction:column;">
+      <div style="font-family:'Poppins',sans-serif;font-weight:900;font-size:56px;color:#7C5CFC;margin-bottom:16px;">2</div>
+      <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:30px;color:#2B2B3A;margin-bottom:12px;">Clean out weekly</div>
+      <div style="font-size:24px;color:#5B5470;font-weight:600;">Sunday night: empty your backpack, sort papers, repack for Monday.</div>
+    </div>
+    <div style="background:#DDF3EF;border-radius:28px;padding:40px;display:flex;flex-direction:column;">
+      <div style="font-family:'Poppins',sans-serif;font-weight:900;font-size:56px;color:#0E9488;margin-bottom:16px;">3</div>
+      <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:30px;color:#2B2B3A;margin-bottom:12px;">Pack the night before</div>
+      <div style="font-size:24px;color:#5B5470;font-weight:600;">Mornings go smoother when you're not hunting for your homework at 7am.</div>
+    </div>
+  </div>
+</section>
+
+<section data-label="First Week Survival Guide" data-speaker-notes="Quick-hit first week tips." style="width:1920px;height:1080px;background:#F1EAFB;font-family:'Nunito',sans-serif;position:relative;overflow:hidden;padding:100px 140px;box-sizing:border-box;">
+  <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:26px;letter-spacing:2px;color:#7C5CFC;margin-bottom:20px;">SURVIVAL GUIDE</div>
+  <h2 style="font-family:'Poppins',sans-serif;font-weight:900;font-size:76px;color:#2B2B3A;margin:0 0 56px;">Your first week, made easy</h2>
+  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:28px;">
+    <div style="background:#FFF;border-radius:24px;padding:32px 36px;display:flex;align-items:center;gap:22px;"><div style="width:20px;height:20px;border-radius:50%;background:#FFD166;flex:none;"></div><div style="font-size:28px;font-weight:700;color:#2B2B3A;">Lay out clothes &amp; pack your bag the night before</div></div>
+    <div style="background:#FFF;border-radius:24px;padding:32px 36px;display:flex;align-items:center;gap:22px;"><div style="width:20px;height:20px;border-radius:50%;background:#FF6B57;flex:none;"></div><div style="font-size:28px;font-weight:700;color:#2B2B3A;">Bring a water bottle and a snack for the day</div></div>
+    <div style="background:#FFF;border-radius:24px;padding:32px 36px;display:flex;align-items:center;gap:22px;"><div style="width:20px;height:20px;border-radius:50%;background:#14B8A6;flex:none;"></div><div style="font-size:28px;font-weight:700;color:#2B2B3A;">Say hi to one new person each day</div></div>
+    <div style="background:#FFF;border-radius:24px;padding:32px 36px;display:flex;align-items:center;gap:22px;"><div style="width:20px;height:20px;border-radius:50%;background:#7C5CFC;flex:none;"></div><div style="font-size:28px;font-weight:700;color:#2B2B3A;">It's okay to ask a teacher for directions</div></div>
+    <div style="background:#FFF;border-radius:24px;padding:32px 36px;display:flex;align-items:center;gap:22px;"><div style="width:20px;height:20px;border-radius:50%;background:#FFD166;flex:none;"></div><div style="font-size:28px;font-weight:700;color:#2B2B3A;">Write down homework before you leave each class</div></div>
+    <div style="background:#FFF;border-radius:24px;padding:32px 36px;display:flex;align-items:center;gap:22px;"><div style="width:20px;height:20px;border-radius:50%;background:#FF6B57;flex:none;"></div><div style="font-size:28px;font-weight:700;color:#2B2B3A;">Breathe — everyone else is figuring it out too</div></div>
+  </div>
+</section>
+
+<section data-label="You're Ready" data-speaker-notes="Closing pep talk, send off with confidence." style="width:1920px;height:1080px;background:#2B2B3A;font-family:'Nunito',sans-serif;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;">
+  <div class="blob" style="position:absolute;width:380px;height:380px;background:#FFD166;top:-120px;right:-100px;opacity:0.9;"></div>
+  <div class="blob" style="position:absolute;width:260px;height:260px;background:#14B8A6;bottom:-80px;left:-60px;"></div>
+  <div class="blob" style="position:absolute;width:150px;height:150px;background:#FF6B57;bottom:120px;right:220px;"></div>
+  <div style="position:relative;z-index:2;width:170px;height:170px;margin-bottom:24px;">
+    <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="mascot-closing" shape="circle" placeholder="RCMS panther mascot" hint-size="170px,170px"></x-import>
+  </div>
+  <h2 style="position:relative;z-index:2;font-family:'Poppins',sans-serif;font-weight:900;font-size:130px;color:#FFFBF0;margin:0;line-height:1;">You're ready.</h2>
+  <p style="position:relative;z-index:2;font-size:36px;color:#C9C4DA;font-weight:700;margin-top:32px;max-width:1000px;">New schedule, new supplies, new tricks — go have the best year yet, 7th grader.</p>
+  <div style="position:relative;z-index:2;font-family:'Poppins',sans-serif;font-weight:800;font-size:26px;letter-spacing:2px;color:#FFD166;margin-top:44px;">RACHEL CARSON MIDDLE SCHOOL · SEE YOU THERE</div>
+</section>
+
+</x-import>
+
+</x-dc>
+</body>
+</html>
